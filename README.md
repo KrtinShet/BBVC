@@ -154,3 +154,5 @@ npm run lint
 - **Smart Contract ABI and Address:** After deploying your `Certificate.sol` contract, the ABI and address will be available in `client/public/Certificate.json`. The client application reads this file to interact with the deployed contract.
 - **IPFS Pinning:** The `server` acts as an intermediary for pinning files to IPFS. Ensure your Pinata API keys are correctly configured.
 - **Wallet Connection:** The client application uses Wagmi for wallet connections. Ensure your MetaMask (or other injected wallet) is connected to the correct network (e.g., Hardhat Localhost).
+
+license: MIT
