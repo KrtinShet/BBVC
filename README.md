@@ -156,3 +156,5 @@ npm run lint
 - **Wallet Connection:** The client application uses Wagmi for wallet connections. Ensure your MetaMask (or other injected wallet) is connected to the correct network (e.g., Hardhat Localhost).
 
 license: MIT
+
+asfaf
